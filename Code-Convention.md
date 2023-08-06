@@ -64,13 +64,13 @@ src
 
     ```
     // bad
-      fileName
+      fileName.jsx
     // bad
-      file_name
+      file_name.jsx
     // bad
-      file-name
+      file-name.jsx
     // good
-      FileName
+      FileName.jsx
     ```
 
 ## css스타일
