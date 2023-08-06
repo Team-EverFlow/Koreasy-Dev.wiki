@@ -29,28 +29,27 @@
     - 하지만, 다수의 [Stateless, or Pure, Components](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions) 들은 파일에 존재해도 된다. eslint: [`react/no-multi-comp`](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-multi-comp.md#ignorestateless).
   - 항상 JSX 구문을 사용한다.
   - 만약 JSX를 이용해 앱을 개발 중이라면 `React.createElement` 구문을 사용하지 않는다.
-  - 
 
 ## 폴더_파일구조
-src
-ㄴactions : redux 상태처리(UI에서 변경된 데이터를 store로 가는 dispatch(검역소)로 전달해주는 역할, 하나의 객체임)
-ㄴassets : 웹페이지 내에서 사용하는 모든 에셋을 저장하는 폴더.
-ㄴcomponents : 웹페이지에서 전체적으로 자주 사용하는 컴포넌트를 모아두는 폴더
-ㄴcontainers : redux 값 상태처리, dispatch가 이뤄지는 폴더
-ㄴpages : 굵직한 하나 하나의 페이지. pages/mainView.jsx 와 같이 작업한다. css파일은 styles 폴더에서 작업한다
-ㄴreducers : dispatch를 통해 받은 액션 객체를 확인하여 store의 상태 변경
-ㄴstyle
-  ㄴvariable/
-    ㄴ colors.scss
-    ㄴ textStyles.scss
-  각 페이지별.scss
-  common.scss
+- src
+- ㄴactions : redux 상태처리(UI에서 변경된 데이터를 store로 가는 dispatch(검역소)로 전달해주는 역할, 하나의 객체임)
+- ㄴassets : 웹페이지 내에서 사용하는 모든 에셋을 저장하는 폴더.
+- ㄴcomponents : 웹페이지에서 전체적으로 자주 사용하는 컴포넌트를 모아두는 폴더
+- ㄴcontainers : redux 값 상태처리, dispatch가 이뤄지는 폴더
+- ㄴpages : 굵직한 하나 하나의 페이지. pages/mainView.jsx 와 같이 작업한다. css파일은 styles 폴더에서 작업한다
+- ㄴreducers : dispatch를 통해 받은 액션 객체를 확인하여 store의 상태 변경
+- ㄴstyle
+-   ㄴvariable/
+-     ㄴ colors.scss
+-     ㄴ textStyles.scss
+-   각 페이지별.scss
+-   common.scss
 
 ## 폴더_파일명
   - 폴더명은 카멜표기법을 사용한다
   - 파일명은 파스칼표기법을 사용하며 컴포넌트명과 동일하게 작성한다
 
-    ```jsx
+    ```
     // bad
       FolderName
     // bad
@@ -62,7 +61,7 @@ src
     ```
 
   - 파일명은 파스칼표기법을 사용하며 컴포넌트명과 동일하게 작성한다
-    ```jsx
+    ```
     // bad
       fileName
     // bad
