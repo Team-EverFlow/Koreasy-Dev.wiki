@@ -5,7 +5,7 @@
 ## 목차
 
   1. [기본규칙](#기본규칙)
-  1. [폴더_파일구조] (#폴더_파일구조)
+  1. [폴더_파일구조](#폴더_파일구조)
   1. [Class vs `React.createClass` vs stateless](#class-vs-reactcreateclass-vs-stateless)
   1. [믹스인](#믹스인)
   1. [명명규칙](#명명규칙)
