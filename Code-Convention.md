@@ -6,6 +6,8 @@
 
   1. [기본규칙](#기본규칙)
   1. [폴더_파일구조](#폴더_파일구조)
+  1. [폴더_파일명](#폴더_파일명)
+  1. [css스타일](#css스타일)
   1. [Class vs `React.createClass` vs stateless](#class-vs-reactcreateclass-vs-stateless)
   1. [믹스인](#믹스인)
   1. [명명규칙](#명명규칙)
@@ -44,6 +46,48 @@ src
   각 페이지별.scss
   common.scss
 
+## 폴더_파일명
+  - 폴더명은 카멜표기법을 사용한다
+  - 파일명은 파스칼표기법을 사용하며 컴포넌트명과 동일하게 작성한다
+
+    ```jsx
+    // bad
+      FolderName
+    // bad
+      folder_name
+    // bad
+      folder-name
+    // good
+      forderName
+    ```
+
+  - 파일명은 파스칼표기법을 사용하며 컴포넌트명과 동일하게 작성한다
+    ```jsx
+    // bad
+      fileName
+    // bad
+      file_name
+    // bad
+      file-name
+    // good
+      FileName
+    ```
+
+## css스타일
+
+  - ClassName은 케밥 케이스를 사용한다
+
+    ```jsx
+    // bad
+      // ...
+        <div className="codeStyle">{this.state.hello}</div>;
+    // bad
+      // ...
+        <div className="CodeStyle">{this.state.hello}</div>;
+    // good
+      // ...
+        <div className="code-style">{this.state.hello}</div>;
+    ```
 
 ## Class vs `React.createClass` vs stateless
 
